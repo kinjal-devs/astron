@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#080b14" />
-  <meta name="description" content="ASTRON — a personal AI command centre." />
-  <title>ASTRON — Personal Intelligence</title>
+  <meta name="description" content="ASTRON." />
+  <title>ASTRON</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -39,25 +39,21 @@
         <div class="top-actions"><span class="system-status"><i></i> LOCAL PREVIEW</span><button class="icon-button" id="helpBtn" aria-label="About ASTRON">?</button></div>
       </header>
       <div class="page-wrap">
-        <section class="page active" id="page-overview">
-          <div class="welcome-row"><div><div class="eyebrow">PERSONAL INTELLIGENCE SYSTEM <span>·</span> 01</div><h1>Your command centre<span class="accent">.</span></h1><p class="subheading">A clear view of your conversations, ideas and ongoing work.</p></div><div class="date-chip" id="dateChip">YOUR SPACE · TODAY</div></div>
-          <div class="hero-panel glass">
-            <div class="hero-copy"><div class="live-tag"><span class="pulse"></span> ASTRON INTERFACE</div><h2>Ready when<br>you are.</h2><p>Your workspace is set up. Start a conversation, capture an idea, or continue a project.</p><button class="primary-button" data-go="conversation">Start a conversation <span>↗</span></button></div>
-            <div class="hero-visual" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="signal-line line-one"></div><div class="signal-line line-two"></div><div class="signal-line line-three"></div><div class="visual-core"><span>ASTRON</span><small>INTELLIGENCE CORE</small></div><div class="visual-node node-a"></div><div class="visual-node node-b"></div><div class="visual-node node-c"></div><div class="visual-readout">CORE STATUS <b>STANDBY</b></div></div>
-            <div class="hero-corner">A / 001</div>
-          </div>
-          <div class="section-heading"><div><div class="eyebrow">AT A GLANCE</div><h3>Your workspace</h3></div><span class="muted tiny">LIVE LOCAL DATA</span></div>
-          <div class="stat-grid">
-            <article class="stat-card glass"><div class="stat-top"><span>Conversations</span><span class="stat-icon">◌</span></div><strong id="conversationCount">00</strong><small>Saved on this device</small></article>
-            <article class="stat-card glass"><div class="stat-top"><span>Memory notes</span><span class="stat-icon">▤</span></div><strong id="memoryCount">00</strong><small>Your saved information</small></article>
-            <article class="stat-card glass"><div class="stat-top"><span>Projects</span><span class="stat-icon">⌘</span></div><strong id="projectCount">00</strong><small>Ideas in your workspace</small></article>
-          </div>
-          <div class="lower-grid">
-            <article class="content-card glass"><div class="card-heading"><div><div class="eyebrow">QUICK ACCESS</div><h3>Pick up where you left off</h3></div><button class="text-button" data-go="projects">All projects ↗</button></div><div id="recentProjects" class="recent-list"><div class="empty-state">Your projects will appear here when you add them.</div></div></article>
-            <article class="content-card glass"><div class="card-heading"><div><div class="eyebrow">SYSTEM MODULES</div><h3>Explore ASTRON</h3></div></div><div class="module-list"><button data-go="memory"><span class="module-symbol">▤</span><span><b>Persistent memory</b><small>Save useful notes and context</small></span><span class="arrow">↗</span></button><button data-go="learning"><span class="module-symbol">⌁</span><span><b>Universal learning</b><small>Explore topics and languages</small></span><span class="arrow">↗</span></button><button data-go="developer"><span class="module-symbol">⌗</span><span><b>Developer workspace</b><small>Plan and organise code projects</small></span><span class="arrow">↗</span></button></div></article>
-          </div>
-          <p class="prototype-note">Prototype mode · AI provider and phone-level permissions are not connected yet.</p>
-        </section>
+        <section class="page active astron-home" id="page-overview">
+  <div class="home-stage">
+    <div class="home-core-wrap" aria-label="Astron AI core">
+      <div class="core-halo halo-a"></div><div class="core-halo halo-b"></div>
+      <div class="core-orbit orbit-a"></div><div class="core-orbit orbit-b"></div><div class="core-orbit orbit-c"></div>
+      <div class="astron-orb"><div class="orb-glass"><div class="robot-face"><span class="robot-eye"></span><span class="robot-eye"></span><span class="robot-mouth"></span></div></div><span class="orb-glint"></span></div>
+      <span class="core-particle particle-a"></span><span class="core-particle particle-b"></span><span class="core-particle particle-c"></span>
+    </div>
+    <form class="home-composer" id="homeChatForm">
+      <button class="home-attach" type="button" aria-label="Voice input" id="homeVoiceBtn">⌁</button>
+      <input id="homeChatInput" autocomplete="off" aria-label="Message Astron" placeholder="Message Astron…" />
+      <button class="home-send" type="submit" aria-label="Send message">↑</button>
+    </form>
+  </div>
+</section>
         <section class="page" id="page-conversation">
           <div class="page-title"><div><div class="eyebrow">INTERACTION / 02</div><h1>Conversation<span class="accent">.</span></h1><p class="subheading">A place for questions, ideas and ongoing discussions.</p></div><button class="secondary-button" id="newChatBtn">＋ New chat</button></div>
           <div class="chat-layout"><aside class="chat-history glass"><div class="card-heading"><h3>Recent chats</h3><span class="tiny muted">ON THIS DEVICE</span></div><div id="chatList" class="chat-list"><div class="empty-state">No conversations saved yet.</div></div></aside><div class="chat-panel glass"><div class="chat-top"><div><span class="pulse"></span><b>ASTRON</b><small>Conversation workspace</small></div><span class="tiny muted">LOCAL PREVIEW</span></div><div class="messages" id="messages"><div class="assistant-message"><span class="message-mark">A</span><div><b>ASTRON</b><p>Hello. This is your conversation workspace. The interface is ready; connect an AI provider to enable real AI responses.</p><small>WELCOME MESSAGE</small></div></div></div><form class="composer" id="chatForm"><button type="button" class="tool-button" id="voiceBtn" title="Use speech input">♩</button><input id="chatInput" autocomplete="off" placeholder="Ask a question or share an idea…" aria-label="Message ASTRON"><button class="send-button" type="submit" aria-label="Send message">↑</button></form><div class="composer-foot">ENTER TO SEND <span>·</span> VOICE INPUT DEPENDS ON BROWSER SUPPORT</div></div></div>
