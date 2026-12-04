@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Create and retain a project",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "project create",
+      "local persistence"
+    ],
+    "description": "A user creates a project and sees it remain in the workspace after reload.",
+    "steps": [
+      "Open Projects",
+      "Create a project named ORBIT and add a short description",
+      "Refresh the page"
+    ],
+    "expected": "The ORBIT project remains visible with its description."
+  },
+  {
+    "name": "Save, search and delete a memory on mobile",
+    "viewport": "mobile",
+    "covers": [
+      "memory create",
+      "memory search",
+      "memory delete",
+      "responsive mobile layout"
+    ],
+    "description": "A user saves a memory, finds it with search, then deletes it.",
+    "steps": [
+      "Open Memory",
+      "Save a memory with a distinctive title",
+      "Search for that title",
+      "Delete the matching memory"
+    ],
+    "expected": "The saved memory appears in search and disappears after deletion."
+  },
+  {
+    "name": "Conversation stores a user message locally",
+    "viewport": "mobile",
+    "covers": [
+      "conversation creation",
+      "local chat history",
+      "voice input fallback"
+    ],
+    "description": "A user sends a message and can see it saved in the conversation workspace.",
+    "steps": [
+      "Open Conversation",
+      "Send a short test message",
+      "Navigate to Overview and return to Conversation"
+    ],
+    "expected": "The conversation and sent message remain available in the local chat history."
+  }
+]
