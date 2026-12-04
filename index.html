@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#080b14" />
+  <meta name="description" content="ASTRON — a personal AI command centre." />
+  <title>ASTRON — Personal Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="ASTRON home"><span class="brand-mark"><i></i><i></i><i></i></span><span>ASTRON</span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">⌂</span>Overview</button>
+        <button class="nav-item" data-page="conversation"><span class="nav-icon">◌</span>Conversation</button>
+        <button class="nav-item" data-page="memory"><span class="nav-icon">▤</span>Memory</button>
+        <button class="nav-item" data-page="projects"><span class="nav-icon">⌘</span>Projects</button>
+        <button class="nav-item" data-page="learning"><span class="nav-icon">⌁</span>Learning</button>
+        <button class="nav-item" data-page="developer"><span class="nav-icon">⌗</span>Developer mode</button>
+      </nav>
+      <div class="side-label side-label-lower">PREFERENCES</div>
+      <nav class="nav-list"><button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span>Settings</button></nav>
+      <div class="sidebar-bottom">
+        <div class="connection"><span class="pulse"></span><span><b>Interface ready</b><small>Local preview environment</small></span></div>
+        <div class="profile"><div class="profile-avatar">A</div><span><b>Personal workspace</b><small>ASTRON prototype</small></span><span class="more">···</span></div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb"><span>ASTRON</span><b>/</b><strong id="pageCrumb">Overview</strong></div>
+        <div class="top-actions"><span class="system-status"><i></i> SYSTEM ONLINE</span><button class="icon-button" id="helpBtn" aria-label="About ASTRON">?</button></div>
+      </header>
+      <div class="page-wrap">
+        <section class="page active" id="page-overview">
+          <div class="welcome-row"><div><div class="eyebrow">PERSONAL INTELLIGENCE SYSTEM <span>·</span> 01</div><h1>Your command centre<span class="accent">.</span></h1><p class="subheading">A clear view of your conversations, ideas and ongoing work.</p></div><div class="date-chip" id="dateChip">YOUR SPACE · TODAY</div></div>
+          <div class="hero-panel glass">
+            <div class="hero-copy"><div class="live-tag"><span class="pulse"></span> ASTRON INTERFACE</div><h2>Ready when<br>you are.</h2><p>Your workspace is set up. Start a conversation, capture an idea, or continue a project.</p><button class="primary-button" data-go="conversation">Start a conversation <span>↗</span></button></div>
+            <div class="hero-visual" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="signal-line line-one"></div><div class="signal-line line-two"></div><div class="signal-line line-three"></div><div class="visual-core"><span>ASTRON</span><small>INTELLIGENCE CORE</small></div><div class="visual-node node-a"></div><div class="visual-node node-b"></div><div class="visual-node node-c"></div><div class="visual-readout">CORE STATUS <b>STANDBY</b></div></div>
+            <div class="hero-corner">A / 001</div>
+          </div>
+          <div class="section-heading"><div><div class="eyebrow">AT A GLANCE</div><h3>Your workspace</h3></div><span class="muted tiny">LIVE LOCAL DATA</span></div>
+          <div class="stat-grid">
+            <article class="stat-card glass"><div class="stat-top"><span>Conversations</span><span class="stat-icon">◌</span></div><strong id="conversationCount">00</strong><small>Saved on this device</small></article>
+            <article class="stat-card glass"><div class="stat-top"><span>Memory notes</span><span class="stat-icon">▤</span></div><strong id="memoryCount">00</strong><small>Your saved information</small></article>
+            <article class="stat-card glass"><div class="stat-top"><span>Projects</span><span class="stat-icon">⌘</span></div><strong id="projectCount">00</strong><small>Ideas in your workspace</small></article>
+          </div>
+          <div class="lower-grid">
+            <article class="content-card glass"><div class="card-heading"><div><div class="eyebrow">QUICK ACCESS</div><h3>Pick up where you left off</h3></div><button class="text-button" data-go="projects">All projects ↗</button></div><div id="recentProjects" class="recent-list"><div class="empty-state">Your projects will appear here when you add them.</div></div></article>
+            <article class="content-card glass"><div class="card-heading"><div><div class="eyebrow">SYSTEM MODULES</div><h3>Explore ASTRON</h3></div></div><div class="module-list"><button data-go="memory"><span class="module-symbol">▤</span><span><b>Persistent memory</b><small>Save useful notes and context</small></span><span class="arrow">↗</span></button><button data-go="learning"><span class="module-symbol">⌁</span><span><b>Universal learning</b><small>Explore topics and languages</small></span><span class="arrow">↗</span></button><button data-go="developer"><span class="module-symbol">⌗</span><span><b>Developer workspace</b><small>Plan and organise code projects</small></span><span class="arrow">↗</span></button></div></article>
+          </div>
+          <p class="prototype-note">Prototype mode · AI provider and phone-level permissions are not connected yet.</p>
+        </section>
+        <section class="page" id="page-conversation">
+          <div class="page-title"><div><div class="eyebrow">INTERACTION / 02</div><h1>Conversation<span class="accent">.</span></h1><p class="subheading">A place for questions, ideas and ongoing discussions.</p></div><button class="secondary-button" id="newChatBtn">＋ New chat</button></div>
+          <div class="chat-layout"><aside class="chat-history glass"><div class="card-heading"><h3>Recent chats</h3><span class="tiny muted">ON THIS DEVICE</span></div><div id="chatList" class="chat-list"><div class="empty-state">No conversations saved yet.</div></div></aside><div class="chat-panel glass"><div class="chat-top"><div><span class="pulse"></span><b>ASTRON</b><small>Conversation workspace</small></div><span class="tiny muted">LOCAL PREVIEW</span></div><div class="messages" id="messages"><div class="assistant-message"><span class="message-mark">A</span><div><b>ASTRON</b><p>Hello. This is your conversation workspace. The interface is ready; connect an AI provider to enable real AI responses.</p><small>WELCOME MESSAGE</small></div></div></div><form class="composer" id="chatForm"><button type="button" class="tool-button" id="voiceBtn" title="Use speech input">♩</button><input id="chatInput" autocomplete="off" placeholder="Ask a question or share an idea…" aria-label="Message ASTRON"><button class="send-button" type="submit" aria-label="Send message">↑</button></form><div class="composer-foot">ENTER TO SEND <span>·</span> VOICE INPUT DEPENDS ON BROWSER SUPPORT</div></div></div>
+        </section>
+        <section class="page" id="page-memory">
+          <div class="page-title"><div><div class="eyebrow">PERSONAL CONTEXT / 03</div><h1>Memory<span class="accent">.</span></h1><p class="subheading">Keep useful notes and project context in one searchable place.</p></div><button class="primary-button" id="addMemoryBtn">＋ Save a memory</button></div>
+          <div class="memory-toolbar glass"><span>YOUR SAVED NOTES</span><input id="memorySearch" placeholder="Search memory…" aria-label="Search memory"></div><div id="memoryList" class="memory-grid"><div class="empty-state glass">No memories yet. Save a note to start building your personal context.</div></div>
+        </section>
+        <section class="page" id="page-projects">
+          <div class="page-title"><div><div class="eyebrow">YOUR WORK / 04</div><h1>Projects<span class="accent">.</span></h1><p class="subheading">Keep your ideas, decisions and next steps organised.</p></div><button class="primary-button" id="addProjectBtn">＋ New project</button></div>
+          <div id="projectGrid" class="project-grid"><div class="empty-state glass">No projects yet. Add one to create your workspace.</div></div>
+        </section>
+        <section class="page" id="page-learning">
+          <div class="page-title"><div><div class="eyebrow">KNOWLEDGE / 05</div><h1>Learning<span class="accent">.</span></h1><p class="subheading">A starting point for learning any subject or language.</p></div></div>
+          <div class="learning-hero glass"><div class="eyebrow">UNIVERSAL LEARNING ASSISTANT</div><h2>Curiosity has<br>no boundaries<span class="accent">.</span></h2><p>Explore a new subject, practise a language, understand a concept or build a study plan. Real AI tutoring will activate when a model provider is connected.</p><button class="primary-button" data-go="conversation">Ask a learning question ↗</button><div class="learning-grid"><button data-topic="Explain a difficult concept in simple steps"><span>01</span><b>Understand a concept</b><small>Break complex topics into clear steps</small></button><button data-topic="Help me practise a new language"><span>02</span><b>Practise a language</b><small>Vocabulary, grammar and pronunciation</small></button><button data-topic="Help me create a study plan"><span>03</span><b>Build a study plan</b><small>Organise topics and revision</small></button><button data-topic="Teach me a coding concept with an example"><span>04</span><b>Learn to code</b><small>Explore programming concepts</small></button></div></div>
+        </section>
+        <section class="page" id="page-developer">
+          <div class="page-title"><div><div class="eyebrow">BUILD / 06</div><h1>Developer mode<span class="accent">.</span></h1><p class="subheading">A dedicated space to track repositories, bugs and development plans.</p></div><span class="status-pill">PLANNING MODE</span></div>
+          <div class="developer-banner glass"><div><div class="eyebrow">DEVELOPMENT WORKSPACE</div><h2>Build with clarity.</h2><p>Connect GitHub later to inspect repositories, review code and manage changes with your approval.</p></div><div class="dev-mark">⌘</div></div>
+          <div class="dev-grid"><article class="content-card glass"><div class="eyebrow">CAPABILITY ROADMAP</div><h3>Planned integrations</h3><div class="roadmap"><div><i class="roadmap-dot done"></i><span><b>Project notes</b><small>Available in this prototype</small></span><em>READY</em></div><div><i class="roadmap-dot"></i><span><b>GitHub connection</b><small>Repository access with permission</small></span><em>PLANNED</em></div><div><i class="roadmap-dot"></i><span><b>Code analysis</b><small>Review files, logs and changes</small></span><em>PLANNED</em></div><div><i class="roadmap-dot"></i><span><b>Build and test</b><small>Run checks in a secure environment</small></span><em>PLANNED</em></div></div></article><article class="content-card glass"><div class="eyebrow">PROJECT SCRATCHPAD</div><h3>Development note</h3><textarea id="devNote" placeholder="Write a bug, feature idea or next step…"></textarea><button class="secondary-button" id="saveDevNote">Save note</button><small class="muted">Stored locally in this browser.</small></article></div>
+        </section>
+        <section class="page" id="page-settings">
+          <div class="page-title"><div><div class="eyebrow">CONFIGURATION / 07</div><h1>Settings<span class="accent">.</span></h1><p class="subheading">Manage this prototype and its local data.</p></div></div>
+          <div class="settings-list glass"><div class="setting-row"><div><b>Interface theme</b><small>Choose the dashboard appearance.</small></div><select id="themeSelect"><option value="midnight">Midnight</option><option value="violet">Violet</option></select></div><div class="setting-row"><div><b>Speech output</b><small>Read browser-generated responses aloud.</small></div><label class="switch"><input type="checkbox" id="speechToggle"><span></span></label></div><div class="setting-row"><div><b>Local workspace data</b><small>Memories and projects are stored in this browser only.</small></div><button class="secondary-button" id="exportData">Export data</button></div><div class="setting-row danger-row"><div><b>Clear local workspace</b><small>Remove saved conversations, memories and projects from this browser.</small></div><button class="danger-button" id="clearData">Clear data</button></div></div>
+          <div class="about-card glass"><div class="eyebrow">ABOUT THIS BUILD</div><h3>ASTRON · Foundation build</h3><p>This is the first interactive dashboard layer. The Python API is included in the project repository as a separate service scaffold. Real AI, cloud sync, wake-word listening and Android system controls require additional connections and permissions.</p><span class="version-tag">VERSION 0.1.0 · FOUNDATION</span></div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <dialog id="itemDialog" class="modal"><form method="dialog" id="itemForm"><div class="modal-head"><div><div class="eyebrow" id="modalEyebrow">WORKSPACE</div><h3 id="modalTitle">Create item</h3></div><button class="close-button" aria-label="Close">×</button></div><label id="fieldLabel" for="itemName">Name</label><input id="itemName" maxlength="80" required placeholder="Give it a name"><label for="itemDescription">Description</label><textarea id="itemDescription" maxlength="500" rows="4" placeholder="Add a little context…"></textarea><div class="modal-actions"><button type="button" class="secondary-button" id="cancelModal">Cancel</button><button type="submit" class="primary-button">Save</button></div></form></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
