@@ -1,5 +1,6 @@
 import './styles.css';
 import './astron-refined.css';
+import './astron-home.css';
 
 type Memory = {id:string; title:string; body:string; created:string};
 type Project = {id:string; title:string; body:string; created:string};
@@ -21,6 +22,8 @@ function go(page:string){ $$('.page').forEach(p=>p.classList.toggle('active',p.i
 $$('[data-page]').forEach(n=>n.addEventListener('click',()=>go(n.dataset.page!)));
 $$('[data-go]').forEach(n=>n.addEventListener('click',()=>go(n.dataset.go!)));
 $('#mobileMenu')?.addEventListener('click',()=>$('#sidebar')!.classList.toggle('open'));
+$('#homeChatForm')?.addEventListener('submit',e=>{e.preventDefault();const field=$('#homeChatInput') as HTMLInputElement;const value=field.value.trim();if(!value)return;go('conversation');sendMessage(value);});
+$('#homeVoiceBtn')?.addEventListener('click',()=>{const Speech=(window as any).SpeechRecognition||(window as any).webkitSpeechRecognition;if(!Speech){toast('Speech input is not supported in this browser');return;}const rec=new Speech();rec.lang=navigator.language||'en-US';rec.onresult=(e:any)=>{($('#homeChatInput') as HTMLInputElement).value=e.results[0][0].transcript;};rec.onerror=()=>toast('Could not capture speech. Try again.');rec.start();toast('Listening…');});
 $('#helpBtn')?.addEventListener('click',()=>toast('ASTRON foundation build · Version 0.1.0'));
 $('#dateChip')!.textContent='YOUR SPACE · '+new Date().toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'}).toUpperCase();
 
